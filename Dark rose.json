@@ -1,0 +1,57 @@
+﻿{
+  "name": "Emerald Vengeance",
+  "author": "Kevin",
+  "description": "Dark fantasy revenge theme with black tones and emerald green roses.",
+  "version": "1.0.0",
+
+
+  "background": {
+    "url": "https://images.unsplash.com/photo-1611095973515-58a8a0e4f3d6",
+    "blur": 6,
+    "dim": 0.65
+  },
+
+
+  "colors": {
+    "primary": "#000000",
+    "secondary": "#0b1f14",
+    "accent": "#1f7a4a",
+
+
+    "text-normal": "#e6f2ec",
+    "text-muted": "#8fb3a1",
+    "text-link": "#2ecc71",
+
+
+    "chat-background": "#050805",
+    "message-bubble": "#0b1f14",
+    "message-bubble-own": "#102b1c",
+
+
+    "mention-background": "#143d2b",
+    "mention-text": "#6bffb2",
+
+
+    "button-background": "#123826",
+    "button-text": "#d9fff0",
+
+
+    "border": "#1f7a4a",
+    "divider": "#0f2a1c"
+  },
+
+
+  "chat": {
+    "bubbleStyle": true,
+    "bubbleRadius": 14,
+    "bubblePadding": 10,
+    "compactMode": false
+  },
+
+
+  "ui": {
+    "roundness": 12,
+    "shadow": true,
+    "glowAccent": true
+  }
+}
